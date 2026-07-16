@@ -1,0 +1,77 @@
+body {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  height: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-image: linear-gradient(
+      rgba(128, 128, 128, 0.757),
+      rgba(128, 128, 128, 0.202),
+      rgba(128, 128, 128, 0.587)
+    ),
+    url(./1.jpg);
+}
+
+form {
+  padding: 10%;
+  padding-top: 5%;
+  width: 80%;
+}
+p {
+  text-align: center;
+  padding: 20px;
+  /* font-weight: 600; */
+  font-size: 50px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+button {
+  width: 80%;
+}
+
+/* button:hover{
+    color: blue;
+    background-color: azure;
+    transition: ease-in-out 3s;
+} */
+.lab{
+  display: flex;
+  justify-content: space-between;
+}
+
+.error{
+  background-color: rgba(205, 92, 92, 0.803);
+  padding: 4px;
+  text-align: center;
+  border-radius: 10px;
+  margin: 4px;
+}
+
+.success{
+  background-color: rgb(92, 205, 98);
+  padding: 4px;
+  text-align: center;
+  margin: 3px;
+  transition: 1s ease-in-out;
+  /* display: none; */
+}
+
+.blank{
+  display: none;
+}
+
+#list{
+  list-style: none;
+  padding: 7px;
+  background-color:  rgba(128, 128, 128, 0);
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./stlye.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <title>Form valid</title>
+  </head>
+  <body>
+    <form id="reg">
+      <p>Sign up</p>
+      <!-- 2 column grid layout with text inputs for the first and last names -->
+      <div class="msg"></div>
+      <div class="row mb-3">
+        <div class="col">
+          <div data-mdb-input-init class="form-outline">
+            <input type="text" id="FirstName" class="form-control" />
+            <div class="lab">
+              <label class="form-label" for="form6Example1"><b>First name</b></label>
+              <p class="FirstNameError"></p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div data-mdb-input-init class="form-outline">
+            <input type="text" id="LastName" class="form-control" />
+            <div class="lab">
+              <label class="form-label" for="form6Example2"
+                ><b>Last name</b></label
+              >
+              <p class="FirstNameError"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text input -->
+      <div data-mdb-input-init class="form-outline mb-3">
+        <input type="text" id="CompanyName" class="form-control" />
+        <label class="form-label" for="form6Example3"
+          ><b>Company name</b></label
+        >
+      </div>
+
+      <!-- Text input -->
+      <div data-mdb-input-init class="form-outline mb-3">
+        <input type="text" id="address" class="form-control" />
+        <label class="form-label" for="form6Example4"><b>Address</b></label>
+      </div>
+
+      <!-- Email input -->
+      <div data-mdb-input-init class="form-outline mb-3">
+        <input type="email" id="Email" class="form-control" />
+        <div class="lab">
+          <label class="form-label" for="form6Example5"><b>Email</b></label>
+          <p class="FirstNameError"></p>
+        </div>
+      </div>
+
+      <!-- Number input -->
+      <div data-mdb-input-init class="form-outline mb-3">
+        <input type="number" id="Phone" class="form-control" />
+        <div class="lab">
+          <label class="form-label" for="form6Example6"><b>Phone</b></label>
+          <p class="FirstNameError"></p>
+        </div>
+      </div>
+
+      <!-- Message input -->
+      <div data-mdb-input-init class="form-outline mb-3">
+        <textarea class="form-control" id="form6Example7" rows="4"></textarea>
+        <label class="form-label" for="form6Example7"
+          ><b>Additional information</b></label
+        >
+      </div>
+
+      <!-- Checkbox -->
+      <div class="form-check d-flex justify-content-center mb-3">
+        <input
+          class="form-check-input me-2"
+          type="checkbox"
+          value=""
+          id="form6Example8"
+          checked
+        />
+        <label class="form-check-label" for="form6Example8">
+          Create an account?
+        </label>
+      </div>
+
+      <!-- Submit button -->
+      <div class="btn">
+        <button
+          data-mdb-ripple-init
+          type="submit"
+          class="btn btn-primary btn-block mb-1"
+        >
+          Place order
+        </button>
+        <div class="successMsg"></div>
+      </div>
+       <ul id="list"></ul>
+    </form>
+   
+    <script src="./script.js"></script>
+  </body>
+</html>
